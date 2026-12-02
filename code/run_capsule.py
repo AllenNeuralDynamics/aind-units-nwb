@@ -389,7 +389,7 @@ def run():
 
                             # load associated recordings
                             recording = si.load(recording_job_dict["recording_dict"], base_folder=data_folder)
-                            skip_times = job_dict.get("skip_times", False)
+                            skip_times = recording_job_dict.get("skip_times", False)
                             if skip_times:
                                 recording.reset_times()
                             timestamps_file = timestamps_folder / f"{recording_name}.npy"
